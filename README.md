@@ -60,14 +60,14 @@ gowc -c file.txt
 
 **Read from standard input (`stdin`):**
 
-* **Linux / macOS / PowerShell:**
+* **Linux / Powershell:**
   ```bash
-  cat test.txt | gowc -l
+  cat file.txt | gowc -l
   ```
 
 * **Windows Command Prompt (`cmd`):**
   ```cmd
-  type test.txt | gowc -l
+  type file.txt | gowc -l
   ```
 ## Project Structure
 
