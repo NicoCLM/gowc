@@ -42,14 +42,14 @@ When no flags are specified, `gowc` prints `<lines> <words> <bytes>` (followed b
 
 ### Examples
 
-Count lines, words, and bytes in a file:
+**Count lines, words, and bytes in a file:**
 
 ```bash
 gowc file.txt
 # Output: 7145 58164 342190 test.txt
 ```
 
-Count specific metrics:
+**Count specific metrics:**
 
 ```bash
 gowc -l file.txt
@@ -58,13 +58,17 @@ gowc -m file.txt
 gowc -c file.txt
 ```
 
-Read from standard input (`stdin`):
+**Read from standard input (`stdin`):**
 
-```bash
-cat file.txt | gowc -l
-# Output: 7145
-```
+* **Linux / macOS / PowerShell:**
+  ```bash
+  cat test.txt | gowc -l
+  ```
 
+* **Windows Command Prompt (`cmd`):**
+  ```cmd
+  type test.txt | gowc -l
+  ```
 ## Project Structure
 
 - `gowc.go` — CLI flag parsing (`flag`), input source resolution (`os.Open` vs `os.Stdin`), rune-based counting logic, and output formatting.
