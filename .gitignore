@@ -1,0 +1,19 @@
+# Compiled binaries (Windows, Linux, macOS)
+gowc
+gowc.exe
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries and coverage files
+*.test
+*.out
+
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
