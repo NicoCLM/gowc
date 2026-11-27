@@ -46,7 +46,7 @@ When no flags are specified, `gowc` prints `<lines> <words> <bytes>` (followed b
 
 ```bash
 gowc file.txt
-# Output: 7145 58164 342190 test.txt
+# Output: 7145 58164 342190 file.txt
 ```
 
 **Count specific metrics:**
